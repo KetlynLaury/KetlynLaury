@@ -1,7 +1,4 @@
 <div align="center">
-<img height="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2x5d2JzaDhvMTRwd2Vib2dubWlqMmplbGdqcXNteXZqOXM5eHMyaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/57nf4oyyMmZ2L9QqJN/giphy.gif" />
-<div>
-  
 <h1> Hello world! Eu sou a Ketlyn Laury</h1>
 
 <img width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KetlynLaury&layout=compact&theme=radical" />
